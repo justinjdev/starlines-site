@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+	--color-bg: #0a0e1a;
+	--color-surface: #111827;
+	--color-text: #e0e7ef;
+	--color-text-muted: #7b8ba3;
+	--color-accent: #00e5ff;
+	--color-accent-hover: #40efff;
+	--font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: var(--font-mono);
+	background: var(--color-bg);
+	color: var(--color-text);
+	line-height: 1.7;
+	-webkit-font-smoothing: antialiased;
+}
+
+a {
+	color: var(--color-accent);
+	text-decoration: none;
+}
+
+a:hover {
+	color: var(--color-accent-hover);
+}
