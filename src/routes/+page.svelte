@@ -3,7 +3,7 @@
 
 <div class="container">
   <div class="content">
-    <h1 class="title">STAR LINES</h1>
+    <h1 class="title">STARHAUL</h1>
     <p class="tagline">Chart routes. Deliver cargo. Don't let the stars down.</p>
 
     <nav class="nav">

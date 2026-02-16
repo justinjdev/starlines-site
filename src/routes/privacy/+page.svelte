@@ -10,7 +10,7 @@
 	<section>
 		<h2>Overview</h2>
 		<p>
-			Star Lines does not collect, store, or share any personal information.
+			Starhaul does not collect, store, or share any personal information.
 		</p>
 	</section>
 
@@ -42,7 +42,7 @@
 	<section>
 		<h2>Analytics & Tracking</h2>
 		<p>
-			Star Lines does not use analytics, advertising, or tracking of any kind.
+			Starhaul does not use analytics, advertising, or tracking of any kind.
 		</p>
 	</section>
 
